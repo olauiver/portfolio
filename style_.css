@@ -1,0 +1,12 @@
+:root { --bg:#fafafa; --text:#222; --gap:15px }
+*{box-sizing:border-box}
+body{margin:0;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text)}
+header{text-align:center;padding:2rem 1rem;border-bottom:1px solid rgba(0,0,0,.05)}
+h1{font-size:2rem;margin:0}
+h2{margin:2rem 0 1rem 1rem;font-weight:500}
+section{padding:0 1rem 2rem}
+.gallery{display:block;margin-left:1rem;margin-right:1rem}
+.gallery img{width:100%;height:auto;border-radius:10px;cursor:pointer;margin-bottom:var(--gap);transition:transform .2s;display:block}
+.gallery img:hover{transform:scale(1.03)}
+.lightbox{display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);justify-content:center;align-items:center;z-index:1000}
+.lightbox img{max-width:90%;max-height:90%;border-radius:10px;box-shadow:0 8px 30px rgba(0,0,0,.6)}
